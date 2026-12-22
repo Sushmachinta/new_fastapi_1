@@ -13,6 +13,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+
 connection = psycopg2.connect(
     user=os.getenv("DB_USER"),
     host=os.getenv("DB_HOST"),
