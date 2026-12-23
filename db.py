@@ -1,10 +1,10 @@
 # import mysql.connector
 # connection = mysql.connector.connect(
-#     user='avnadmin',
-#     host='pg-2dd492b5-chintasushma999-0a51.k.aivencloud.com',
-#     password='AVNS_aLZGib6luLwz9iZhc5O',
-#     port=10353,
-#     database='defaultdb'
+#     user=
+#     host=
+#     password=
+#     port=
+#     database=
 # )
 
 import psycopg2
